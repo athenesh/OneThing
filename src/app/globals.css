@@ -4,18 +4,27 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #212529;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #212529;
+    --foreground: #ffffff;
   }
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-press-start), sans-serif;
+}
+
+/* NES.css Overrides for Dark Mode if needed, but defaults are usually okay */
+.nes-btn {
+  font-family: inherit !important;
+}
+
+.nes-input {
+  font-family: inherit !important;
 }
